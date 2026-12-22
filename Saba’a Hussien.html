@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Saba’a Hussien</title>
+<meta name="claude:search" content="Personal profile and portfolio website for Saba’a Hussien, cybersecurity specialist. Opens on grid paper with large moving words, a cross-stitch picture, a card that flips and sticky notes that appear by themselves, on scroll and when the grid is clicked. Visitors pick a focus such as offensive security or GRC to filter the track record, projects, skills and certifications. Also an online CV or resume.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=IBM+Plex+Sans:wght@300;400;500;600&family=Reem+Kufi:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#190d10);--paper:light-dark(#fffafa,#1f1115);--grid:light-dark(#f0dfe1,#351e24);--ink:light-dark(#23090f,#fbeeee);--soft:light-dark(#6a4a50,#cfb1b5);--line:light-dark(#e6d3d5,#47262d);--hot:light-dark(#a8122e,#ff8b99);--pale:light-dark(#e2949f,#8d4552);--red:#8c1027;--deep:#23090f;--note:#ffc9cd;--ease:cubic-bezier(.2,.8,.2,1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:140px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Reem Kufi","IBM Plex Sans",sans-serif;line-height:1.1;margin:0;font-weight:600}
+h2{font-size:clamp(32px,4.6vw,48px)}h3{font-size:22px}p{margin:0}ul{margin:0;padding:0;list-style:none}
+.band{padding-block:clamp(48px,7vw,100px);padding-inline:max(16px,5vw,calc((100% - 1200px)/2))}
+a{color:inherit;text-underline-offset:4px}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}[hidden]{display:none!important}
+.k{stroke:var(--ink)}.o{stroke:var(--hot)}.p{stroke:var(--pale)}
+.c{fill:none;stroke-width:.27;stroke-linecap:round;transform-box:fill-box;transform-origin:center;animation:sew .45s both;transition:transform .5s cubic-bezier(.2,1.6,.4,1)}
+@keyframes sew{from{opacity:0}}
+.still *{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}#motion{display:none!important}}
+</style></head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;padding-block:8px!important;transition:background .35s,color .35s,border-color .35s}
+nav.dk{background:var(--deep);color:#fff;border-color:#4b2831}
+nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-size:15px;position:relative}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}nav a:hover::after,nav a.on::after{transform:none}
+nav .me{font:600 21px "Reem Kufi",sans-serif}nav .me::after{display:none}
+#motion{margin-left:auto;min-height:44px;padding:0 16px;border:1px solid currentColor;border-radius:99px;background:none;font-size:14px}
+@media(max-width:700px){nav{gap:0 18px}nav a:not(.me){order:3}nav a:not(.me){font-size:14px}}
+</style>
+<nav class="band" aria-label="Sections"><a class="me" href="#top">Saba’a Hussien</a><a href="#work">Track record</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a><button id="motion" type="button">Pause motion</button></nav>
+
+<style>
+.hero{position:relative;background:var(--paper) linear-gradient(var(--grid) 1.5px,transparent 1.5px) 0 0/28px 28px;overflow:hidden;padding-block:clamp(32px,5vw,64px)!important;cursor:crosshair}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--grid) 1.5px,transparent 1.5px) 0 0/28px 28px}
+.hero>*{position:relative}.cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.now{display:inline-flex;align-items:center;gap:10px;padding:6px 16px;border-radius:99px;background:var(--red);color:#fff;font-weight:500;font-size:15px}
+.now i{width:10px;height:10px;border-radius:50%;background:#fff;animation:beat 1.6s ease-in-out infinite}@keyframes beat{50%{transform:scale(.45)}}
+h1{font-size:clamp(44px,7.2vw,88px);line-height:1.04;letter-spacing:-.02em;margin:26px 0 24px}
+h1 .l{display:block;white-space:nowrap}h1 .l span{display:inline-block;white-space:pre;animation:drop .8s var(--ease) both;transition:transform .25s,color .25s}@keyframes drop{from{transform:translateY(.7em) rotate(9deg);opacity:0}}
+h1 .l span:hover{color:var(--hot);transform:translateY(-.08em)}
+.lead{font-size:19px;font-weight:300;max-width:46ch}
+.tags{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:8px 20px;border:1.5px solid var(--ink);border-radius:6px;background:var(--bg);text-decoration:none;font-weight:500;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 var(--hot)}
+#motif{display:block;width:100%;max-width:434px;margin-inline:auto}
+.card{display:block;position:relative;width:min(290px,100%);height:190px;margin:-64px 0 0 -28px;padding:0;border:0;background:none;perspective:900px;text-align:left;animation:sway 5s ease-in-out infinite;transform-origin:50% 0}
+.card:hover,.card:focus-visible{animation-play-state:paused}
+@keyframes sway{0%,100%{transform:rotate(2deg)}50%{transform:rotate(4.5deg)}}
+.card>span{display:block;height:100%;transform-style:preserve-3d;transition:transform .7s var(--ease)}.card[aria-pressed=true]>span{transform:rotateY(180deg)}
+.card>span>span{position:absolute;inset:0;padding:20px 18px 12px;background:var(--note);color:#23090f;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:4px 7px 0 #0002;display:flex;flex-direction:column}
+.card .bk{transform:rotateY(180deg);background:var(--red);color:#fff}.card strong{font:600 21px/1.2 "Reem Kufi",sans-serif}
+.card em,.nt{font:600 23px/1.1 Caveat,cursive}.card em{margin-top:10px}.card small{margin-top:auto;font-size:14px;text-decoration:underline}
+.card::before{content:"";position:absolute;z-index:2;left:42%;top:-9px;width:62px;height:20px;background:#fff9;border:1px solid #0001;transform:rotate(-2deg)}
+.nt{position:absolute!important;z-index:4;width:176px;min-height:104px;padding:16px 14px;border:0;background:var(--note);color:#23090f;text-align:left;box-shadow:4px 7px 0 #0002;rotate:var(--r);animation:pop .45s cubic-bezier(.2,1.6,.4,1) both}.nt:hover{scale:1.06;z-index:6}.nt{transition:scale .2s}.nt.off{animation:peel .35s ease-in forwards}@keyframes peel{to{transform:translate(50px,-90px) rotate(35deg);opacity:0}}
+#do,#work,#projects,#skills,#certs{position:relative}.nt.sec{top:clamp(6px,2vw,28px);right:max(16px,5vw,calc((100% - 1200px)/2));z-index:3}#certs .sec{top:-84px;right:0}
+@media(max-width:600px){.nt{width:142px;min-height:84px;padding:12px;font-size:19px}}@keyframes pop{from{transform:scale(.2)}}
+.tr{position:absolute!important;width:28px;height:28px;pointer-events:none;animation:fade 1s forwards}.tr::before,.tr::after{content:"";position:absolute;left:2px;top:12.5px;width:24px;height:3.5px;border-radius:2px;background:var(--hot);rotate:45deg}.tr::after{rotate:-45deg}@keyframes fade{to{opacity:0}}
+.hero{padding-bottom:150px!important}.hint{width:fit-content;margin-top:22px;color:var(--soft);font-size:15px}.hint button{border:0;background:none;padding:10px 0;color:var(--hot);text-decoration:underline;text-underline-offset:4px;font-weight:500}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}h1{font-size:clamp(40px,13vw,80px)}.side{padding-top:8px}#motif{max-width:320px}.card{margin:-44px 0 0 0}}
+</style>
+<header class="hero band" id="top"><div class="cols"><div>
+<p class="now"><i></i>AI Security Engineer at TGIPAY</p>
+<h1 id="h1" aria-label="Test systems. Train people. Audit controls."><span class="l">Test systems.</span><span class="l">Train people.</span><span class="l">Audit controls.</span></h1>
+<p class="lead">I’m a cybersecurity specialist in Ramallah, Palestine. I find the weaknesses, explain them clearly, and help people put the right controls in place.</p>
+<div class="tags"><a class="btn" href="mailto:sabahu200@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/sabaa-hussien">LinkedIn</a><a class="btn" href="https://github.com/sabahu2002">GitHub</a></div>
+<p class="hint">Click the grid to find hidden notes, or <button id="reveal" type="button">show one</button> <button id="clear" type="button" style="margin-left:12px" hidden>clear them</button></p>
+</div><div class="side"><svg id="motif" viewBox="-15.5 -15.5 31 31" role="img" aria-label="Cross-stitch embroidery picture that changes"></svg>
+<button class="card" id="card" type="button" aria-pressed="false"><span><span><strong>Saba’a Hussien</strong>Cybersecurity Specialist<em>Yes, that’s tatreez. Security is also about the pattern.</em><small>Turn over</small></span><span class="bk"><strong>In short</strong>ISO/IEC 27001:2022 Lead Auditor, CompTIA Security+ trainer and certified red team analyst.<small>Turn back</small></span></span></button></div></div></header>
+
+<style>
+.say{background:var(--deep);color:#fff}.say p{font-size:clamp(22px,3vw,34px);line-height:1.4;font-weight:300;max-width:34em}.say span{opacity:var(--a,1);transition:opacity .3s}
+</style>
+<section class="band say dark"><p id="say">Cybersecurity professional with a B.Sc. in Network and Information Security and hands-on experience across penetration testing, security training and GRC. I pair offensive-security skills with governance knowledge, data analysis in Python, SQL and Power BI, and clear technical communication.</p></section>
+
+<main>
+<style>
+#do h2{margin-bottom:32px}#cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+#cards button{display:flex;flex-direction:column;gap:10px;padding:18px;text-align:left;border:1.5px solid var(--line);border-radius:6px;background:var(--paper);transition:transform .25s var(--ease),border-color .2s,box-shadow .25s}
+#cards button:hover{transform:translateY(-8px) rotate(-1deg);border-color:var(--hot)}#cards button[aria-pressed=true]{border-color:var(--hot);box-shadow:6px 6px 0 var(--hot)}
+#cards svg{width:100%;max-width:130px}#cards button:hover .c{animation:sew .5s both}#cards strong{font:600 20px/1.15 "Reem Kufi",sans-serif}#cards span{font-size:15px;line-height:1.45;color:var(--soft)}
+@media(max-width:1000px){#cards{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}@media(max-width:480px){#cards button:last-child{grid-column:1/-1}}
+.lens{position:sticky;top:61px;z-index:5;background:var(--bg);border-block:1px solid var(--line);padding-block:10px!important;display:flex;gap:16px;align-items:center}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:3px}.chips button{flex:none;min-height:44px;padding:6px 16px;border:1px solid var(--line);border-radius:99px;background:none;font-size:15px}.chips button:hover{border-color:var(--hot)}.chips button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+#count{margin-left:auto;color:var(--soft);font-size:14px;white-space:nowrap}
+#prog{position:absolute;left:0;bottom:-2px;width:100%;height:4px;background:repeating-linear-gradient(90deg,var(--hot) 0 10px,transparent 10px 16px);clip-path:inset(0 100% 0 0)}
+@media(max-width:1000px){#count{display:none}}@media(max-width:700px){.lens{top:0}nav{position:static}html{scroll-padding-top:80px}}
+</style>
+<section class="band" id="do"><h2>What I do</h2><div id="cards"></div></section>
+<div class="lens band" role="group" aria-label="Filter by focus"><div class="chips" id="chips"></div><span id="count" role="status"></span><i id="prog" aria-hidden="true"></i></div>
+
+<style>
+#work h2{margin-bottom:32px}.job{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr) minmax(0,150px);gap:14px 40px;padding:40px 20px;margin-inline:-20px;border-top:1px solid var(--line);transition:background .3s}.job:hover{background:var(--paper)}
+.when{display:flex;gap:12px;align-items:center;color:var(--hot);font-weight:500;margin-bottom:12px}.when::before{content:"";width:5px;height:18px;border-radius:3px;background:var(--hot);transition:height .3s var(--ease)}.job:hover .when::before{height:34px}
+.job h3{font-size:25px;margin-bottom:6px}.org{color:var(--soft)}
+.job li,.proj li{padding-left:22px;position:relative;margin-bottom:10px;max-width:68ch}.job li::before,.proj li::before{content:"×";position:absolute;left:2px;color:var(--hot);font-weight:600}
+.fig{text-align:right;color:var(--soft);font-size:15px;line-height:1.35}.fig strong{display:block;font:600 52px/1 "Reem Kufi",sans-serif;color:var(--hot);margin-bottom:6px}
+@media(max-width:900px){.job{grid-template-columns:minmax(0,1fr) minmax(0,120px);margin-inline:0;padding-inline:0}.job ul{grid-column:1/-1;grid-row:2}}
+@media(max-width:420px){.fig strong{font-size:40px}}
+</style>
+<section class="band" id="work"><h2>Track record</h2><div id="jobs"></div></section>
+
+<style>
+#projects{background:var(--deep);color:#fff}#projects h2{margin-bottom:36px}#plist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.proj{padding:28px;border:1px solid #5a323c;border-radius:6px;transition:transform .3s var(--ease),border-color .3s}.proj:hover{transform:translateY(-6px);border-color:#ff8b99}
+.proj h3{font-size:25px}.proj p{color:#e8b4ba;margin:8px 0 18px}.proj li::before{color:#ff8b99}.proj b{font-weight:600;color:#ffb3bc}.proj.wide{grid-column:1/-1}.proj.wide ul{columns:2;column-gap:48px}.proj.wide li{break-inside:avoid}
+@media(max-width:860px){#plist{grid-template-columns:minmax(0,1fr)}.proj.wide ul{columns:1}.proj{padding:22px 18px}}
+</style>
+<section class="band dark" id="projects"><h2>Projects</h2><div id="plist"></div></section>
+
+<style>
+#skills h2{margin-bottom:28px}.sk{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:10px 40px;padding-block:20px;border-top:1px solid var(--line)}
+.sk ul{display:flex;flex-wrap:wrap;gap:8px}.sk li{padding:6px 14px;border:1px solid var(--line);border-radius:6px;background:var(--paper);transition:transform .2s,background .2s,color .2s}.sk li:hover{transform:translateY(-4px) rotate(-2deg);background:var(--red);color:#fff}
+@media(max-width:700px){.sk{grid-template-columns:minmax(0,1fr)}}
+.creds{background:var(--paper);border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px clamp(24px,6vw,88px)}
+.creds h2{font-size:clamp(28px,3.4vw,36px);margin-bottom:20px}.creds li{padding-block:13px;border-top:1px solid var(--line)}.creds strong{display:block;font-weight:600}.creds small{font-size:14px;color:var(--soft)}.solo{grid-column:1/-1}
+@media(max-width:700px){.creds{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--red);color:#fff}.mail{display:inline-block;font:600 clamp(25px,6vw,68px)/1.15 "Reem Kufi",sans-serif;margin:18px 0 28px;text-decoration-thickness:2px}
+footer .btn{background:none;border-color:#fff}footer .btn:hover{box-shadow:5px 5px 0 #fff}footer :focus-visible,.dark :focus-visible{outline-color:#fff}
+</style>
+<section class="band" id="skills"><h2>Skills</h2><div id="slist"></div></section>
+<section class="band creds"><div id="certs"><h2>Certifications</h2><ul id="clist"></ul></div>
+<div id="edu"><h2>Education</h2><ul>
+<li><strong>B.Sc. in Network and Information Security</strong>An-Najah National University, Nablus<br><small>2020 – 2024</small></li>
+<li><strong>Data Science and Machine Learning Training Program</strong>GGateway and IBT Learning. Python, SQL, Power BI, machine learning, NLP, deep learning and data engineering.<br><small>Jan – Mar 2026</small></li></ul>
+<h2 style="margin-top:36px">Languages</h2><ul><li><strong>Arabic</strong>Native</li><li><strong>English</strong>Fluent</li></ul></div>
+</section></main>
+<footer class="band" id="contact"><h2>Need a second pair of eyes on your security?</h2><a class="mail" href="mailto:sabahu200@gmail.com">sabahu200@gmail.com</a>
+<div class="tags" style="margin:0"><button class="btn" id="copy" type="button">Copy email address</button><a class="btn" href="https://www.linkedin.com/in/sabaa-hussien">LinkedIn</a><a class="btn" href="https://github.com/sabahu2002">GitHub</a><a class="btn" href="#top">Back to top</a></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),all=s=>[...document.querySelectorAll(s)];
+const lenses=[['all','Everything'],['offensive','Offensive security'],['defensive','Defence and networks'],['grc','GRC and audit'],['training','Training'],['data','Engineering and data']];
+// s and e are months counted from January 2024
+const jobs=[
+{t:'AI Security Engineer',o:'TGIPAY, remote',w:'Oct 2026 – Present',s:33,e:36,k:'defensive grc data',b:['Security owner for a team-built ML fraud-detection prototype (FastAPI, PostgreSQL, Docker, React).','Built the FastAPI and PostgreSQL backend (REST API, Alembic migrations, least-privilege database roles) and delivered changes through reviewed pull requests.','Implemented API authentication and authorization with server-side sessions, role-based access control, login rate limiting and audit logging, covered by automated regression tests.','Developed a STRIDE threat model of <b>73 threats</b>, including ML risks such as model tampering, with a matching security controls checklist.','Setting up an encrypted, access-controlled custody environment on Linux for the model-evaluation dataset, with scripted readiness checks.']},
+{t:'Cybersecurity Mentor',o:'AREISTO Software Company, internship program, remote',w:'Nov 2025 – Feb 2026',s:22,e:26,k:'training offensive',b:['Mentored university cybersecurity students with hands-on guidance in security fundamentals, penetration testing and threat analysis.','Supervised and reviewed trainee tasks, giving technical feedback that strengthened analytical, security-focused thinking.']},
+{t:'CompTIA Security+ Trainer',o:'GreenArmor Academy, remote',w:'Aug 2025 – Oct 2025',s:19,e:22,k:'training defensive',b:['Led structured CompTIA Security+ training programs focused on practical defensive skills and certification readiness.','Built real-world lab environments where students investigated security incidents, analyzed log data, and applied threat detection and response techniques.','Introduced industry tools and practices, including SIEM workflows, endpoint protection strategies and security governance principles.','Designed lesson plans, labs and assessments; mentored students from diverse backgrounds, improving confidence and job readiness.']},
+{t:'Information Technology Specialist',o:'GreenArmor Academy, remote',w:'Dec 2024 – Oct 2025',s:11,e:22,k:'defensive training',b:['Managed and secured the academy’s WordPress website serving <b>200+ monthly users</b>, improving usability and remediating identified web-application security gaps.','Supported 10+ virtual training sessions, coordinated logistics for 10+ events, and maintained records for <b>100+ trainees</b> with ongoing technical support.','Updated website content and contributed to social-media outreach, helping boost engagement by <b>15%</b>.','Collaborated with internal teams and external partners to support program objectives and streamline workflows.']},
+{t:'Red Team Intern',o:'Titan Shield, Ramallah',w:'Jan 2025 – Apr 2025',s:12,e:16,k:'offensive',b:['Performed web-application penetration tests across 10+ scenarios, exploiting <b>15+ vulnerabilities</b> including XSS, SQLi, CSRF and authentication flaws.','Executed the full penetration-testing lifecycle: reconnaissance, scanning, exploitation and post-exploitation.','Authored technical reports with clear findings and remediation guidance for technical and non-technical stakeholders.','Completed <b>50+ labs</b> on Hack The Box and PortSwigger Web Security Academy and solved 10+ CTF challenges.']},
+{t:'Penetration Testing Intern',o:'CyStack, Ramallah',w:'May 2024 – Jun 2024',s:4,e:6,k:'offensive',b:['Conducted penetration tests on 3 web applications, identifying and documenting <b>10+ critical vulnerabilities</b>.','Simulated real-world exploitation techniques in a controlled environment to validate and prioritize risk.','Authored a comprehensive penetration-testing report adopted by the team as a reference guide for future projects.']},
+{t:'Help Desk Support Intern',o:'Nablus Municipality, Nablus',w:'Feb 2024 – May 2024',s:1,e:5,k:'defensive',b:['Resolved <b>50+ technical support tickets</b>, reducing average resolution time by 15%.','Gained hands-on proficiency with Fortinet FortiGate firewalls, applying hardening configurations.','Helped maintain and upgrade network infrastructure, contributing to a <b>20% reduction</b> in downtime.']}];
+const projects=[
+{t:'Governance and GRC advisory',o:'Freelance for a confidential Saudi public-sector entity, Jun – Aug 2026',k:'grc data',c:'wide',b:['Audited a <b>766-page</b> public-sector accounting manual and its authority matrix against IPSAS, COSO, GAO Green Book and IIA standards, building Python-based text analysis to verify control gaps with page-level evidence.','Audited a 34-page Boards and Committees operating manual against COSO, ISO 37000 and OECD principles; documented <b>18 prioritized findings</b> (4 critical) covering delegation of authority, RACI consistency and external-representation controls.','Commissioned to rebuild the Boards and Committees management policy from those findings: a nine-chapter, <b>29-article</b> structure, a coverage matrix tying each article to its source findings and bylaw provisions, and seven operational templates.','Reviewed a public-facing mobility-services regulatory guide against Saudi national legislation (PDPL, Labor Law, anti-bribery, administrative-law principles), producing a <b>30-observation register</b> (6 critical), 27 verification questions, and a severity–priority matrix with a conditional-approval recommendation.']},
+{t:'Securing the Future',o:'Graduation project: a framework using address-less models, SDN, HTTP Permanent and IPv6 to prevent IP scanning',k:'defensive',b:['Developed an IPv6 networking model that cut network overhead by <b>40%</b> and reduced IP-scanning success rates by <b>50%</b> by concealing server addresses.','Implemented dynamic IP allocation via Software-Defined Networking, optimizing resource utilization by <b>35%</b>.']},
+{t:'SmartBank Shield',o:'Data science and machine learning',k:'data',b:['Applied machine-learning and data-analysis techniques (Python, SQL) and built analytical dashboards and Power BI reporting workflows.','<a href="https://github.com/sabahu2002/SmartBank-Shield">View the code on GitHub</a>']},
+{t:'Tutoring for Master’s students',o:'Paid freelance engagement, Saudi Arabia, Sep 2025',k:'training',b:['Delivered one-on-one online tutoring in cybersecurity and networking, tailored to Master’s-level graduate coursework.']}];
+const skills=[
+['Offensive security','offensive','Penetration Testing|Vulnerability Assessment|OWASP Top 10|Burp Suite|Nmap|Metasploit|Gobuster|Dirbuster'],
+['Defensive security','defensive','SIEM Workflows|IDS/IPS|Endpoint Security|Log Analysis|Threat Detection & Response|Incident Investigation'],
+['GRC and compliance','grc','ISO/IEC 27001:2022|COSO|ISO 37000|Risk Management|Security Auditing|Control Mapping|Compliance Automation'],
+['Networking and systems','defensive','Linux & Windows Server Administration|Network Design|VLANs|VPNs|FortiGate Firewall Management'],
+['Data and reporting','data grc','Python|Bash|SQL|Power BI|Excel|Dashboard Development|Technical Documentation'],
+['Professional','training grc offensive','Technical Reporting|Training & Mentoring|Stakeholder Communication|Event & Program Coordination']];
+const certs=[
+['ISO/IEC 27001:2022 Lead Auditor','','grc'],['CompTIA Security+','Certified Trainer','training defensive'],
+['Certified Red Team Analyst (CRTA)','','offensive'],['Certified Web Red Team Analyst (CWRTA)','','offensive'],
+['Fortinet Certified Associate in Cybersecurity','','defensive'],['Fortinet Certified Fundamentals in Cybersecurity','','defensive'],
+['Cisco CCNAv7','Networks; Switching, Routing and Wireless; Enterprise Networking, Security and Automation','defensive'],
+['Professional IT Infrastructure','80 training hours, Experts Turnkey Solutions, Mercy Corps and Gaza Sky Geeks, Jul 2026','defensive'],
+['Security Monitoring System Maintenance and Operation','25 hours, Apr 2026','defensive'],['Soft Skills and Employability Skills','20 hours, Apr 2026','training']];
+
+// Motifs: 15 x 15 stitches. Half rows are mirrored around the last column.
+const half=r=>(x,y)=>(r[y+7]||'')[7-Math.abs(x)]||'.';
+const art={
+all:half(['.....###','########','##......','##......','##....oo','##...ooo','##...ooo','##....oo','##.....o','.##....o','.##...oo','..##....','...##...','....####','......##']),
+offensive:(x,y)=>{const r=Math.hypot(x,y);return r<1.5?'o':r>5&&r<6.3||r>2.6&&r<3.7?'#':(x===0||y===0)&&r>3?'#':'.'},
+defensive:half(['.....###','...#####','...##...','...##...','...##...','...##...','.#######','.#######','.#####oo','.#####oo','.######o','.######o','.#######','.#######','........']),
+grc:half(['.......o','..######','..#....#','.#.#...#','.#.#...#','#...#..#','#...#..#','ooooo..#','.ooo...#','.......#','.......#','.......#','......##','....####','........']),
+training:half(['........','##......','####....','#..###..','#....###','#.oo...#','#...oo.#','#......#','#.oo...#','#...oo.#','#......#','###....#','..####.#','.....###','.......#']),
+data:(x,y)=>{if(y===7)return'#';const c=Math.floor((x+7)/4),g=(x+7)%4;return g<3&&y<6&&y>=[3,0,-3,-7][c]?(c===3?'o':'#'):'.'}};
+
+const figs=[['73','threats modelled'],['','Interns mentored and tasks reviewed'],['','Security+ labs, lessons and assessments'],['100+','trainees supported'],['15+','vulnerabilities exploited'],['10+','critical vulnerabilities found'],['20%','less downtime, with my contribution']];
+const about={offensive:'Web-application penetration tests, from reconnaissance to the final report.',defensive:'Firewalls, log analysis, incident investigation and network design.',grc:'Audits and policies checked against ISO, COSO and national law.',training:'Security+ courses, labs, mentoring and one-to-one tutoring.',data:'Secure backends, Python analysis, machine learning and dashboards.'};
+const notes=['50+ labs done on Hack The Box and PortSwigger','10+ CTF challenges solved','766 pages: my longest audited manual','I speak Arabic and English','200+ monthly users on the site I secured','One of my reports became the team’s reference guide','My graduation project hides servers from IP scans','73 threats in one STRIDE model','Certified red teamer, twice: CRTA and CWRTA','I tutored Master’s students one to one','50+ help desk tickets resolved','I wrote a policy structure with 29 articles','Fortinet and Cisco trained','10+ events coordinated','30 observations in one regulatory review','I threat-model machine learning too','I harden FortiGate firewalls','I use Python to check audit evidence'];
+const spots={do:'Pick a card and the page changes',work:'Attack, defend, audit, teach: I’ve done all four',projects:'34-page manual, 18 findings, 4 critical',skills:'Burp Suite, Nmap and Metasploit are in my toolbox',certs:'ISO 27001 Lead Auditor'};
+const li=a=>'<ul>'+a.map(x=>`<li>${x}</li>`).join('')+'</ul>';
+const cls={'#':'k',o:'o',p:'p'};
+const cross=(x,y,c)=>`<path class="c ${cls[c]}" data-x="${x}" data-y="${y}" style="animation-delay:${Math.round(Math.hypot(x,y)*55)}ms" d="M${x-.36} ${y-.36}l.72 .72m0-.72l-.72 .72"/>`;
+const core=k=>{let s='';for(let y=-7;y<=7;y++)for(let x=-7;x<=7;x++){const c=art[k](x,y);if(c!=='.')s+=cross(x,y,c)}return s};
+let frame='';for(let y=-15;y<=15;y++)for(let x=-15;x<=15;x++){const a=Math.abs(x),b=Math.abs(y),d=Math.max(a,b),t=Math.min(a,b),z=Math.abs((t+2)%4-2);
+ if(d===15||d===9)frame+=cross(x,y,'p');else if(d<15&&d>9){if(d===13-z)frame+=cross(x,y,'#');else if(d===13&&z===2)frame+=cross(x,y,'o')}}
+$('motif').innerHTML=`<g>${frame}</g><g id="core"></g>`;
+$('chips').innerHTML=lenses.map(([k,n])=>`<button id="lens-${k}" data-l="${k}">${n}</button>`).join('');
+$('cards').innerHTML=lenses.slice(1).map(([k,n])=>`<button id="card-${k}" data-l="${k}"><svg viewBox="-8 -8 16 16" aria-hidden="true">${core(k)}</svg><strong>${n}</strong><span>${about[k]}</span></button>`).join('');
+$('jobs').innerHTML=jobs.map((j,i)=>`<article class="job" data-k="${j.k}"><div><div class="when">${j.w}</div><h3>${j.t}</h3><p class="org">${j.o}</p></div>${li(j.b.map(x=>x.replace(/<\/?b>/g,'')))}<div class="fig">${figs[i][0]?`<strong>${figs[i][0]}</strong>`:''}${figs[i][1]}</div></article>`).join('');
+$('plist').innerHTML=projects.map(p=>`<article class="proj ${p.c||''}" data-k="${p.k}"><h3>${p.t}</h3><p>${p.o}</p>${li(p.b)}</article>`).join('');
+$('slist').innerHTML=skills.map(([n,k,s])=>`<div class="sk" data-k="${k}"><h3>${n}</h3>${li(s.replace(/&/g,'&amp;').split('|'))}</div>`).join('');
+$('clist').innerHTML=certs.map(([n,d,k])=>`<li data-k="${k}"><strong>${n}</strong>${d?`<small>${d}</small>`:''}</li>`).join('');
+let n0=0;all('h1 .l').forEach(l=>{l.innerHTML=[...l.textContent].map(c=>`<span aria-hidden="true" style="animation-delay:${n0++*28}ms">${c}</span>`).join('')});
+$('say').innerHTML=$('say').textContent.split(' ').map(w=>`<span>${w}</span>`).join(' ');
+
+const calm=matchMedia('(prefers-reduced-motion:reduce)');let paused=false,booted=false,cur='';
+const slide=(e,from,delay=0)=>{if(!calm.matches&&!paused)e.animate([{transform:from},{transform:'none'}],{duration:750,delay,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'})};
+const show=k=>{if(k===cur)return;cur=k;
+ all('[data-k]').forEach(e=>e.hidden=k!=='all'&&!e.dataset.k.split(' ').includes(k));
+ all('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===k));
+ const n=i=>$(i).querySelectorAll(':scope>[data-k]:not([hidden])').length;
+ $('projects').hidden=!n('plist');document.querySelector('nav [href="#projects"]').hidden=!n('plist');$('certs').hidden=!n('clist');$('edu').classList.toggle('solo',!n('clist'));
+ $('count').textContent=`${n('jobs')} of ${jobs.length} roles, ${n('plist')} of ${projects.length} projects`;
+ $('core').innerHTML=core(k);
+ if(booted)all('.job:not([hidden]),.proj:not([hidden]),.sk:not([hidden])').forEach((e,i)=>slide(e,'translateY(48px)',Math.min(i,6)*70))};
+const fromHash=()=>{const h=location.hash.slice(1);if(lenses.some(l=>l[0]===h))show(h);else if(!cur)show('all')};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;const k=b.dataset.l===cur?'all':b.dataset.l;show(k);location.hash=k;if(b.closest('#cards')||$('work').getBoundingClientRect().top<0)$('work').scrollIntoView()});
+addEventListener('hashchange',fromHash);fromHash();booted=true;
+
+// The picture changes by itself until a focus is chosen
+let step=0;setInterval(()=>{if(cur!=='all'||paused||calm.matches||document.hidden||$('motif').getBoundingClientRect().bottom<0)return;step=(step+1)%lenses.length;$('core').innerHTML=core(lenses[step][0])},3800);
+$('motion').addEventListener('click',()=>{paused=!paused;document.documentElement.classList.toggle('still',paused);$('motion').textContent=paused?'Play motion':'Pause motion'});
+$('card').addEventListener('click',()=>$('card').setAttribute('aria-pressed',$('card').getAttribute('aria-pressed')!=='true'));
+
+// Grid: stitches follow the pointer, clicks reveal notes
+const hero=$('top');let last='',ni=0;
+const tint=['#ffc9cd','#ffe27a','#ffffff','#f7a8b0'],turn=[-4,3,-2,5,-6];
+const note=(text,n)=>{const b=document.createElement('button');b.className='nt';b.type='button';b.textContent=text;b.style.cssText=`background:${tint[n%4]};--r:${turn[n%5]}deg`;return b};
+const live=()=>[...hero.querySelectorAll('.nt:not(.off)')];
+const tally=()=>$('clear').hidden=!live().length;
+const peel=b=>{if(calm.matches||paused)b.remove();else{b.classList.add('off');b.onanimationend=()=>b.remove()}tally()};
+const pin=(x,y)=>{const on=live();if(on.length>=(innerWidth<760?5:12))peel(on[0]);const b=note(notes[ni%notes.length],ni++);b.title='Click to remove';
+ b.style.left=Math.max(8,Math.min(x,hero.clientWidth-190))+'px';b.style.top=Math.max(8,Math.min(y,hero.clientHeight-130))+'px';b.onclick=()=>peel(b);hero.append(b);tally()};
+// Look for a place on the grid where a note covers nothing
+const freeSpot=()=>{const h=hero.getBoundingClientRect(),w=innerWidth<=600?142:176,t=122;
+ const busy=[...hero.querySelectorAll('.now,.lead,.btn,.hint,#motif,.card,.nt:not(.off)')].map(e=>{const r=e.getBoundingClientRect(),i=e.matches('.nt')?22:e.id==='motif'?r.width*.1:0;return{left:r.left+i,right:r.right-i,top:r.top+i,bottom:r.bottom-i}});
+ all('h1 .l').forEach(l=>{const a=l.getBoundingClientRect(),z=l.lastElementChild.getBoundingClientRect();busy.push({left:a.left,right:z.right,top:a.top+8,bottom:a.bottom})});
+ for(let i=0;i<1500;i++){const x=12+Math.random()*(h.width-w-24),y=10+Math.random()*(h.height-t-16),L=h.left+x,T=h.top+y;if(!busy.some(b=>L<b.right+8&&L+w>b.left-8&&T<b.bottom+6&&T+t>b.top-6))return[x,y]}};
+hero.addEventListener('click',e=>{if(e.target.closest('a,button'))return;const b=hero.getBoundingClientRect();pin(e.clientX-b.left-88,e.clientY-b.top-20)});
+$('reveal').addEventListener('click',()=>{const p=freeSpot()||[Math.random()*(hero.clientWidth-190),hero.clientHeight*(.45+Math.random()*.4)];pin(...p)});
+$('clear').addEventListener('click',()=>{auto=99;live().forEach(peel);$('reveal').focus()});
+// A few notes arrive by themselves, then stop
+let auto=0;const arrive=()=>{if(auto>=6)return;if(!paused&&!document.hidden){const p=freeSpot();if(!p)return;pin(...p);auto++}setTimeout(arrive,1100)};setTimeout(arrive,1700);
+// One note per section, stuck beside its heading; a click swaps it for another
+const stick=new IntersectionObserver(es=>es.forEach(({target:e,isIntersecting:v})=>{if(!v)return;stick.unobserve(e);let n=Object.keys(spots).indexOf(e.id);
+ const put=t=>{const b=note(t,n);b.classList.add('sec');b.title='Click for another note';b.onclick=()=>{b.remove();n++;put(notes[ni++%notes.length]).focus({preventScroll:true})};e.append(b);return b};setTimeout(()=>put(spots[e.id]),350)}),{rootMargin:'0px 0px -25% 0px'});
+Object.keys(spots).forEach(k=>stick.observe($(k)));
+hero.addEventListener('pointermove',e=>{if(calm.matches||paused||e.pointerType==='touch')return;const b=hero.getBoundingClientRect(),x=Math.floor((e.clientX-b.left)/28),y=Math.floor((e.clientY-b.top)/28);if(x+','+y===last)return;last=x+','+y;
+ if(e.target.closest('a,button,h1,.lead,#motif'))return;const t=document.createElement('i');t.className='tr';t.style.left=x*28+'px';t.style.top=y*28+'px';t.onanimationend=()=>t.remove();hero.append(t)});
+
+// Stitches in the picture move away from the pointer
+const m=$('motif');let q=false;
+const push=(px,py)=>m.querySelectorAll('.c').forEach(c=>{const dx=c.dataset.x-px,dy=c.dataset.y-py,d=Math.hypot(dx,dy),f=(4.5-d)*.45/(d||1);c.style.transform=d<4.5?`translate(${dx*f}px,${dy*f}px) rotate(${(4.5-d)*20}deg)`:''});
+m.addEventListener('pointermove',e=>{if(calm.matches||paused||q)return;q=true;requestAnimationFrame(()=>{q=false;const b=m.getBoundingClientRect();push((e.clientX-b.left)/b.width*31-15.5,(e.clientY-b.top)/b.height*31-15.5)})});
+m.addEventListener('pointerleave',()=>requestAnimationFrame(()=>push(99,99)));
+
+// Things glide in as they come into view; text is always present
+const seen=new IntersectionObserver(es=>{let n=0;es.forEach(({target:e,isIntersecting:v})=>{if(!v)return;seen.unobserve(e);
+ if(e.matches('.fig'))slide(e,'translateX(70px) scale(.7)',150);else slide(e,e.matches('.job ul')?'translateX(50px)':'translateY(50px)',n++*70)})},{threshold:.05});
+all('main h2,footer h2,.mail,#cards button,.job ul,.fig,.proj,.sk,#clist li,#edu').forEach(e=>seen.observe(e));
+const words=all('#say span'),links=all('nav a[href^="#"]:not(.me)');
+const onScroll=()=>{const h=document.documentElement;$('prog').style.clipPath=`inset(0 ${100-100*h.scrollTop/Math.max(1,h.scrollHeight-innerHeight)}% 0 0)`;
+ document.querySelector('nav').classList.toggle('dk',all('.dark').some(e=>{const r=e.getBoundingClientRect();return r.top<=40&&r.bottom>40}));
+ let on='';links.forEach(a=>{const s=document.querySelector(a.hash);if(!s.hidden&&s.getBoundingClientRect().top<innerHeight*.4)on=a.hash});links.forEach(a=>a.classList.toggle('on',a.hash===on));
+ const r=$('say').getBoundingClientRect(),p=calm.matches?1:(innerHeight*.95-r.top)/(innerHeight*.45);words.forEach((w,i)=>w.style.setProperty('--a',i/words.length<p?1:.55))};
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('sabahu200@gmail.com');$('copy').textContent='Copied'}catch{$('copy').textContent='Select the address above to copy'}setTimeout(()=>$('copy').textContent='Copy email address',2500)});
+}
+</script>
+</body></html>
